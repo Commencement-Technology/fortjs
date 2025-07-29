@@ -8,6 +8,6 @@
     "author": "RrArdian",
     "license": "ISC",
     "dependencies": {
-        "koa": "^2.4.1"
+        "koa": "^3.0.1"
     }
 }
